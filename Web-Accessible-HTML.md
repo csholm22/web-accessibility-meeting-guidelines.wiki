@@ -1,1 +1,141 @@
-# SEMANTIC HTML IS ALREADY ACCESSIBLE!
+# Semantic HTML = accessible
+
+## Document Structure and Landmarks
+
+There are two basic groups that form the document structure and landmarks.
+
+1. The DOM - What the computer reads
+2. The content - What the human reads
+
+The DOM is how the page itself is actually structured, the frame or architecture. Document here means the page in the development sense. This is basically machine readable code, important for assistive technologies like screen readers. One part of this is landmarks. Landmarks are sectioning containers, standard ways of designating sections for your page. These are basically your HTML5 elements like header, main, aside, footer, etc. 
+
+The second is how the content is structured or the information architecture of your page. This is human readable information, there has to be an order to your content that makes sense. This includes headings, and creating a logical document outline.
+
+**Things to watch for:**
+* A4.1.1 - Parsing: The page must have a doctype (e.g. <!doctype html>) 
+* A3.1.1 - Language of the page: The html tag needs need the lang attribute to meet A3.1.1 - language of the page which is a ISO 639-1 code.
+  (en for English. [Full list ISO 639-1 Language](https://en.wikipedia.org/wiki/ISO_639-1))
+
+  `<html lang="en">`
+
+* A2.4.2 - Page Titled: Unique descriptive title that is different for every page.
+
+  ` <title>Welcome to Accessible HTML!</title>`
+  
+* AA 1.4.4 - Resize Text: Set meta viewport to:
+
+  ` <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">`
+* 1.4.1: Increase text up to 200% without losing readability or functionality. Text, images and controls cannot be cut off, nor do you want the text increase to cause any horizontal scrollbars. Use relative units for sizing your element, either use rem or ems.
+
+* A 1.3.1 - Info and Relationships, A 2.4.a - Bypass Blocks: Use HTML5 landmark tags (e.g. header, main, footer, aside, nav). Use aria-label to label multiple page landmarks.
+
+## Example HTML
+```html
+        <!doctype html>
+        <html lang="en">
+
+        <head>
+          <meta charset="utf-8" />
+          <meta http-equiv="x-ua-compatible" content="ie=edge">
+          <title>Welcome to Acme Web Design!</title>
+          <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+          <meta name="description" content="We build and design the best sites!" />
+
+          <link href="css/main.css" rel="stylesheet" />
+
+        </head>
+
+        <body>
+          <header class="header">
+            <a class="skip-link" href="#main">Skip to main</a>
+            <div class="wrapper">
+              <img class="header-logo" src="images/logo.png" alt="" />
+              <span class="header-title">Acme Web Design, we are the best!</span>
+              <form action="/search" method="POST" role="search">
+                <label class="visuallyHidden visible@768" for="query">Search</label>
+                <input id="query" type="search" />
+                <button>Search</button>
+              </form>
+            </div>
+            <button id="menu-trigger" type="button">Menu</button>
+          </header>
+
+          <nav id="main-nav" class="navigation" aria-label="site">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="products.html">Products</a></li>
+              <li><a href="services.html">Services</a></li>
+              <li><a href="portfolio.html">Portfolio</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </nav>
+
+          <div class="hero">
+            <img src="images/home-header.png" width="1280" height="360" alt="Web design is home for us" />
+          </div>
+
+          <div id="wrapper">
+            <main id="main" class="main" tabindex="-1">
+              <h1>Welcome to Acme Web Design!</h1>
+              <p>
+                Acme makes the best web sites. There is nobody better. Please take the time to read about our awesome company.
+              </p>
+
+              <h2>How to make an awesome website</h2>
+              <ol>
+                <li>Find examples of other sites you like</li>
+                <li>Gather any pictures or graphics you like</li>
+                <li>Contact Acme Web Design</li>
+                <li>Get an awesome domain name</li>
+                <li>Get an awesome web host</li>
+              </ol>
+
+            </main>
+
+            <aside class="sidebar">
+              <nav class="navigation" aria-label="page">
+                <ul>
+                  <li><a href="link1.html">Sub Link 1</a></li>
+                  <li><a href="link2.html">Sub Link 2</a></li>
+                  <li><a href="link3.html">Sub Link 3</a></li>
+                  <li><a href="link4.html">Sub Link 4</a></li>
+                </ul>
+              </nav>
+            </aside>
+          </div>
+
+          <footer class="footer">
+            <nav class="navigation" aria-label="site">
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </nav>
+            <p>Copyright 2016, All rights reserved.</p>
+            <p>Best if viewed on my monitor</p>
+            <p><a href="sitemap.html">Site Map</a></p>
+          </footer>
+          <script src="js/navigation.js"></script>
+        </body>
+
+        </html>
+```
+
+
+
+
+
+## Lists
+
+## Navigation and Skip Links
+
+## Tables
+
+## Forms, Focus, and Color Contrast
+
+
