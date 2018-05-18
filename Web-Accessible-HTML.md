@@ -29,6 +29,9 @@ The second is how the content is structured or the information architecture of y
 
 * A 1.3.1 - Info and Relationships, A 2.4.a - Bypass Blocks: Use HTML5 landmark tags (e.g. header, main, footer, aside, nav). Use aria-label to label multiple page landmarks.
 
+* A 2.4.6: Use headers (h1, h2, h3) to outline your page. Every Page should have only one h1 and should be the first element in your <main> section. Most screen reader users will navigate the page using headers, this is why it’s important to provide a logical outline for you content.
+
+
 ## Example HTML
 ```html
         <!doctype html>
@@ -37,7 +40,7 @@ The second is how the content is structured or the information architecture of y
         <head>
           <meta charset="utf-8" />
           <meta http-equiv="x-ua-compatible" content="ie=edge">
-          <title>Welcome to Acme Web Design!</title>
+          <title>Welcome to Accessible HTML!</title>
           <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
           <meta name="description" content="We build and design the best sites!" />
 
@@ -50,7 +53,7 @@ The second is how the content is structured or the information architecture of y
             <a class="skip-link" href="#main">Skip to main</a>
             <div class="wrapper">
               <img class="header-logo" src="images/logo.png" alt="" />
-              <span class="header-title">Acme Web Design, we are the best!</span>
+              <span class="header-title">Accessible HTML!, is the best!</span>
               <form action="/search" method="POST" role="search">
                 <label class="visuallyHidden visible@768" for="query">Search</label>
                 <input id="query" type="search" />
@@ -79,7 +82,7 @@ The second is how the content is structured or the information architecture of y
             <main id="main" class="main" tabindex="-1">
               <h1>Welcome to Acme Web Design!</h1>
               <p>
-                Acme makes the best web sites. There is nobody better. Please take the time to read about our awesome company.
+                Accessible HTML makes the best web sites. There is nobody better. Please take the time to read about our awesome company.
               </p>
 
               <h2>How to make an awesome website</h2>
