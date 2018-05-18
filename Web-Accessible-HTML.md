@@ -1,5 +1,13 @@
 # Semantic HTML = accessible
 
+* [Document Structure and Landmarks](#document-structure-and-landmarks)
+* [Lists](#lists)
+* [Navigation and Skip Links](#navigation-and-skip-links)
+* [Tables](#tables)
+* [Forms, Focus, and Color Contrast](#forms-focus-and-color-contrast)
+
+
+
 ## Document Structure and Landmarks
 
 There are two basic groups that form the document structure and landmarks.
