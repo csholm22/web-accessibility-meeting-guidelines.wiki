@@ -14,7 +14,11 @@
 
 WCAG 2.0 is the global standard. 508 is only for the United States.
 
+
+***
 **Meeting WCAG 2.0 Level AA covers all of Section 508.**
+***
+
 
 **The four main guiding principles of accessibility in WCAG 2.0 are:**
 * Perceivable - Users must be able to perceive the information being presented.
