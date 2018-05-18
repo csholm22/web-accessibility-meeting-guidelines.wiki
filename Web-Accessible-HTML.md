@@ -31,6 +31,9 @@ The second is how the content is structured or the information architecture of y
 
 * A 2.4.6: Use headers (h1, h2, h3) to outline your page. Every Page should have only one h1 and should be the first element in your <main> section. Most screen reader users will navigate the page using headers, this is why it’s important to provide a logical outline for you content.
 
+   Mac users can use **Apple's VoiceOver: Launch by pressing Cmd + F5**
+
+
 
 ## Example HTML
 ```html
