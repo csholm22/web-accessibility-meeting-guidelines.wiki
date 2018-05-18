@@ -6,8 +6,6 @@
 * [Tables](#tables)
 * [Forms, Focus, and Color Contrast](#forms-focus-and-color-contrast)
 
-
-
 ## Document Structure and Landmarks
 
 There are two basic groups that form the document structure and landmarks.
@@ -189,9 +187,39 @@ There isn't a specific requirement that calls for the use of lists, but they are
       </dl>
 ```
 
-
-
 ## Navigation and Skip Links
+
+### Level AA guideline, 3.2.3 - Consistent Navigation. 
+This guideline states that any navigation that is repeated across your site should also remain in the same order. Basically that means it should always be in the same spot and in the same order. 
+
+
+### Level AA guideline, 2.4.5 - Multiple Ways. 
+This guideline states that you need to provide more than one way to find pages in your site. And one way we can do this in the header is providing search functionality. If you don't have the capability of providing this functionality, you should provide a site map.
+
+ ### Level AA guideline 3.2.4 - Consistent Identification. 
+ This states that components that have the same functionality should be identified consistently. Just like consistent navigation, buttons and icons should be labeled the same if they are used for the same purpose. Using a search box as an example, the Submit button can't be labeled Search on one page and go on another, keep them the same.
+
+ ### Level A guideline 2.4.4 - Link Purpose. 
+ This guideline states that the purpose of each link can be determined by the link text alone. Basicaly, don't use words like Click Here ,Read More, Learn More. When using a screen reader, the user doesn't have any context to where this link will take them. Be descirptive on where the link will take them. If you really must hide the disciptive text for sighted users, use a span with a screen reader only css class.
+
+ ```HTML
+  <a href="products.html">Read more
+            <span class="visuallyHidden"> on our products page</span></a>. 
+ ```
+
+  ### Level A guideline, 2.4.1 - Bypass Blocks. 
+  This guideline states that we provide a way to bypass blocks of content that are repeated across our pages.
+  These users use the Tab key, and since most templates always has navigation at the top of the page it can get very frustrating to have to move past each one of those links just to get to the main content. For these users we provide a skip link. A skip link is the very first item on the page that is encountered. It is a link that will take them to the main content.
+
+  ```HTML
+<body>
+  <header class="header">
+    <a class="skip-link" href="#main">Skip to main</a>
+    ...
+  <main id="main" class="main" tabindex="-1">
+      <h1>Services</h1>
+
+  ```
 
 ## Tables
 
