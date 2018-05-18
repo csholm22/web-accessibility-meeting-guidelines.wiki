@@ -12,7 +12,7 @@ The DOM is how the page itself is actually structured, the frame or architecture
 The second is how the content is structured or the information architecture of your page. This is human readable information, there has to be an order to your content that makes sense. This includes headings, and creating a logical document outline.
 
 **Things to watch for:**
-* A4.1.1 - Parsing: The page must have a doctype (e.g. <!doctype html>) 
+* A4.1.1 - Parsing: The page must have a doctype (e.g. `<!doctype html>`) 
 * A3.1.1 - Language of the page: The html tag needs need the lang attribute to meet A3.1.1 - language of the page which is a ISO 639-1 code.
   (en for English. [Full list ISO 639-1 Language](https://en.wikipedia.org/wiki/ISO_639-1))
 
