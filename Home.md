@@ -3,11 +3,8 @@
 
 Welcome to the web-accessibility-meeting-guidelines wiki!
 
-
-![image](http://r.ddmcdn.com/w_830/s_f/o_1/cx_0/cy_66/cw_288/ch_162/APL/uploads/2014/10/cat_5-1.jpg)
-
-|  WCAG 2.0 Criteria | Section 508 Provision |
-|  ------ | ------ |
+|WCAG 2.0 Criteria | Section 508 Provision  |
+|---|---|
 |  1.1.1 Non-text Content Level A | 1194.22 (a) |
 |  1.2.1 Audio-only and Video-only (Prerecorded) Level A | 1194.22 (a) |
 |  1.2.2 Captions (Prerecorded) Level A | 1194.22 (b) |
