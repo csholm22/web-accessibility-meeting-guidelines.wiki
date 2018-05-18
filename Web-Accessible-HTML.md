@@ -35,7 +35,7 @@ The second is how the content is structured or the information architecture of y
 
 
 
-## Example HTML
+### Example HTML of a Page
 ```html
         <!doctype html>
         <html lang="en">
@@ -132,11 +132,56 @@ The second is how the content is structured or the information architecture of y
         </html>
 ```
 
-
-
-
-
 ## Lists
+**The three types of lists:**
+* Ordered List `<ol>`
+* Unordered List `<ul>`
+* Description List `<dl>`
+
+There isn't a specific requirement that calls for the use of lists, but they are part of meeting Level A 1.3.1 - Info and Relationships. Using lists and meeting this guideline is really dependent on the content you have, so you may not need them. Chances are though, you will.
+
+### Example HTML of Lists 
+``` HTML
+      <h2>How to make an awesome website</h2>
+      <ol>
+        <li>Find examples of other sites you like</li>
+        <li>Gather any pictures or graphics you like</li>
+        <li>Contact Us</li>
+        <li>Get an awesome domain name</li>
+        <li>Get an awesome web host</li>
+      </ol>
+
+
+      <h2>List of services</h2>
+
+      <ul>
+        <li>Web Design</li>
+        <li>Web Development</li>
+        <li>Accessibility</li>
+        <li>Search Engine Optimization</li>
+        <li>Graphic/ Logo Design</li>
+        <li>Copywriting</li>
+        <li>Maintenance</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <dl>
+        <dt>Can you help me get a domain name?</dt>
+        <dd>Yes, we can help you get a domain name.
+          Read more on our <a href="products.html">products</a> page.
+        </dd>
+        <dt>Do you provide web hosting</dt>
+        <dd>Yes, we have really awesome servers.
+          <a href="products.html">Read more
+            <span class="visuallyHidden"> on our products page</span></a>.
+        </dd>
+        <dt>Do you use semicolons in your Javascript</dt>
+        <dd>Yes, if its good for Tim Berners-Lee then it's good for us</dd>
+      </dl>
+```
+
+
 
 ## Navigation and Skip Links
 
