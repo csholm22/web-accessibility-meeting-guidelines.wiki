@@ -1,6 +1,30 @@
-Welcome to the web-accessibility-meeting-guidelines wiki!
+# Web Accessibility Guidelines wiki!
 
-## Mapping WCAG 2.0 to 508
+## Strive for WCAG level AA
+
+### Helpful Links
+[Revised-508-standards-quick-reference-guide](https://www.section508.gov/refresh-toolkit/revised-508-standards-quick-reference-guide)
+
+[WCAG20 Quick Refence](https://www.w3.org/WAI/WCAG20/quickref/)
+
+#### WCAG 2.0 Levels of Conformances
+* Level A - Most basic of web accessibility features
+* Level AA - Biggest and most common barriers
+* Level AAA - Highest level of accessibility
+
+
+
+WCAG 2.0 is the global standard. If you are meeting WCAG level AA, you are 508 compliant.
+
+#### The four main guiding principles of accessibility in WCAG 2.0 are:
+* Perceivable - Users must be able to perceive the information being presented.
+* Operable - Users must be able to operate the interface.
+* Understandable - Users must be able to understand the information as well as the operation of the user interface.
+* Robust - Users must be able to access the content as technologies advance.
+
+
+
+#### Mapping WCAG 2.0 to 508
 
 | [WCAG 2.0 Criteria](https://www.w3.org/WAI/WCAG20/quickref/) | [Section 508 Provision](https://section508.gov/content/quick-reference-guide) |
 | :-- | :-- |
