@@ -424,7 +424,11 @@ Forms are one of the most common pitfalls for accessibility.
 
 *  Level A guideline 1.4.1, basically states that color is not used as the only visual means of conveying information, indicating either action, prompting a response, or distinguishing a visual element.
 
+***
+
     <p style="padding: 16px; border: 1px solid red;">A red border to indicate the error is not very helpful for vision impaired users.</p>
+
+*** 
 
    Colorblind doesn't mean that you can't see colors, or that you see everything in grayscale, and red or green deficiency just means that you have a hard time distinguishing those colors from others.
 
