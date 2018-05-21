@@ -426,7 +426,7 @@ Forms are one of the most common pitfalls for accessibility.
 
 ***
 
-    <p style="padding: 16px; border: 1px solid red;">A red border to indicate the error is not very helpful for vision impaired users.</p>
+    A red border to indicate the error is not very helpful for vision impaired users.
 
 *** 
 
