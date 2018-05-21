@@ -5,6 +5,8 @@
 
 [WCAG20 Quick Refence](https://www.w3.org/WAI/WCAG20/quickref/)
 
+[Webaim.org Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
 #### WCAG 2.0 Levels of Conformances
 * Level A - Most basic of web accessibility features
 * Level AA - Biggest and most common barriers
