@@ -392,7 +392,8 @@ Forms are one of the most common pitfalls for accessibility.
         </label>
         <input id="fullname" name="fullname" type="text" required="">
   ```
-* Placeholders should never be used in place of labels
+* Placeholders
+  * Placeholders should never be used in place of labels
 
   * Default browser placeholders are hard to see for users with low vision or users that have a level of colorblindness. 
   
@@ -400,18 +401,17 @@ Forms are one of the most common pitfalls for accessibility.
 
   *  Darkening placeholder text can lead some users will think that these fields are already prefilled, which can lead to confusion.
     
-  * Maintain proper color contrast throughout your site
-    * Foreground color stands out from the background color including:
-      * links states (hover, focus) 
-      * images and videos
-      * other elements
-    * Doesn't apply to disabled elements or logos
+* Maintain proper color contrast throughout your site    
+  * Foreground color stands out from the background color including:
+    * links states (hover, focus) 
+    * images and videos
+    * other elements
+  * Doesn't apply to disabled elements or logos
+  *  Having proper color contrast not only affects low-vision users, but it could also be situational or environmental, such as the case when you're outside with your mobile phone and the screen gets washed out by the sun.
 
-    *  Having proper color contrast not only affects low-vision users, but it could also be situational or environmental, such as the case when you're outside with your mobile phone and the screen gets washed out by the sun.
+* If special format is required, like for dates or currencies, then you need to provide instructions. 
 
-  * If special format is required, like for dates or currencies, then you need to provide instructions. 
-
-*   When building your own interfaces you need to make sure that you provide the same level of accessibility that would be provided with native HTML elements, so your fancy widgets need to be just as accessible.
+* When building your own interfaces you need to make sure that you provide the same level of accessibility that would be provided with native HTML elements, so your fancy widgets need to be just as accessible.
 
 * Inputs and Labels should have a logical structure and groupings.
 
