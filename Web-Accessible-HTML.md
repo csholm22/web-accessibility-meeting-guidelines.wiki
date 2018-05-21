@@ -382,4 +382,224 @@ A table is used to display data like text, images, links, form fields, etc., in 
 
 ## Forms, Focus, and Color Contrast
 
+Forms are one of the most common pitfalls for accessibility.
+
+* inputs need to have proper labels.
+  ```html
+     <label for="fullname">
+          Name (Required):
+          <span class="error-message">Name cannot be empty</span>
+        </label>
+        <input id="fullname" name="fullname" type="text" required="">
+  ```
+* Placeholders should never be used in place of labels
+
+  * Default browser placeholders are hard to see for users with low vision or users that have a level of colorblindness. 
+  
+  *  Light gray color against a white background has poor contrast. Level AA guideline 1.4.3 for Contrast states that visual presentation of text and images of text have a contrast ration of at least 4.5:1.
+
+  *  Darkening placeholder text can lead some users will think that these fields are already prefilled, which can lead to confusion.
+    
+  * Maintain proper color contrast throughout your site
+    * Foreground color stands out from the background color including:
+      * links states (hover, focus) 
+      * images and videos
+      * other elements
+    * Doesn't apply to disabled elements or logos
+
+    *  Having proper color contrast not only affects low-vision users, but it could also be situational or environmental, such as the case when you're outside with your mobile phone and the screen gets washed out by the sun.
+
+  * If special format is required, like for dates or currencies, then you need to provide instructions. 
+
+*   When building your own interfaces you need to make sure that you provide the same level of accessibility that would be provided with native HTML elements, so your fancy widgets need to be just as accessible.
+
+* Inputs and Labels should have a logical structure and groupings.
+
+* Level A guideline 1.3.3 for Sensory Characteristics states that instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, size, visual location, orientation, or sound. Basically, you can't use instructions that include things like the big rectangle or the red item to the right.
+
+* All functionality of content is operable through a keyboard interface.
+  * Level A guideline 2.1.2, which states that if a keyboard focus can be moved to a component of the page using a keyboard interface, then focus can be moved away from that component using only a keyboard interface. Keyboard traps can occur when scripting is used to either intercept or highjack keystrokes like tab or arrow keys.
+
+*  For Level AA guideline 2.4.7 for Focus Visible make sure we provide some level of focus indication, to let the keyboard user know which element they're interacting with.
+
+*  Level A guideline 1.4.1, basically states that color is not used as the only visual means of conveying information, indicating either action, prompting a response, or distinguishing a visual element.
+
+    <p style="padding: 16px; border: 1px solid red;">A red border to indicate the error is not very helpful for vision impaired users.</p>
+
+   Colorblind doesn't mean that you can't see colors, or that you see everything in grayscale, and red or green deficiency just means that you have a hard time distinguishing those colors from others.
+
+* Level AA guideline 3.3.3 for Error Suggestion states that when possible, you should provide information on how to correct the error.
+
+
+* Tabindex
+  * should follow the visual order of elements on the screen, and the visual order of elements should match the DOM.
+
+  *  The only acceptable values that should be used are -1 and 0.
+
+      Setting tabindex higher than 0 will lead to unpredictable behavior, you will need to set a numbered tabindex for every element on the screen.
+
+  * Tabindex of 0 will add the element to the natural tab order.
+  
+  *  Tabindex of -1 is focusable via JavaScript.
+
+
+* Level AA guideline 3.3.4 for Error Prevention. This guideline basically states that any time a user is engaging in a legal, financial, or data action, you must allow a way to reverse that action, check the action before completing, and then providing a confirmation of the completed action. 
+
+  Think of this as your typical shopping cart scenario where you can cancel your order during checkout, you're presented with a summary of items you're about to order, and finally a confirmation of a successful order. 
+  
+* Level A guideline 2.2.1 Timing Adjustable, which states that for each time limit that is set by the content, the user has the ability to turn off, adjust, or extend the time limit. 
+
+  This applies to any forms with time limits to submit, or even automatically logging out due to inactivity. Users must be given at least 20 seconds in order to extend a time limit via a simple action like pressing any key.
+
+  This guideline does not apply to time sensitive cases like auctions or reserved seats for events.
+
+### Example HTML of a form
+```html
+
+        <section id="errors" aria-live="assertive" tabindex="-1"></section>
+
+        <form id="contact" action="/contact.php" method="POST" novalidate>
+
+
+            <label for="fullname" aria-live="assertive">
+          Name (Required):
+          <span class="error-message">Name cannot be empty</span>
+        </label>
+            <input id="fullname" name="fullname" type="text" required />
+
+            <label for="email" aria-live="assertive">
+          Email (Required):
+          <span class="error-message">Email cannot be empty</span>
+        </label>
+            <input id="email" name="email" type="email" required />
+
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" />
+
+            <fieldset>
+                <legend>Phone Number Type</legend>
+
+                <label>
+            <input type="radio" name="phone-type" value="home"> Home
+          </label>
+
+                <label>
+            <input type="radio" name="phone-type" value="work"> Work
+          </label>
+
+                <label>
+            <input type="radio" name="phone-type" value="cell"> Cell
+          </label>
+            </fieldset>
+
+            <fieldset class="reset">
+                <legend class="styled-legend">Address</legend>
+
+                <label for="street">Street</label>
+                <input id="street" name="street" type="text" />
+
+                <label for="city">City</label>
+                <input id="city" name="city" type="text" />
+
+                <label for="state">State</label>
+                <input id="state" name="state" type="text" />
+
+                <label for="zip">Zip</label>
+                <input id="zip" name="zip" type="text" />
+
+            </fieldset>
+
+            <label for="comments" aria-live="assertive">
+          Comments (Required):
+          <span class="error-message">Comments cannot be empty</span>
+        </label>
+            <textarea id="comments" name="comments" required></textarea>
+
+
+            <label>
+          <input type="checkbox" name="newsletter"> Subscribe to newsletter
+        </label>
+
+            <button type="submit">Submit</button>
+
+        </form>
+    </main>
+
+    <script>
+        var errors = document.getElementById('errors');
+        var form = document.getElementById('contact');
+        var required = Array.prototype.slice.call(form.querySelectorAll('[required]'));
+
+        form.addEventListener('blur', function(e) {
+
+            if (e.target.hasAttribute('required')) {
+                validate(e.target);
+            }
+
+        }, true);
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var invalid = [];
+
+            required.forEach(function(field) {
+
+                if (validate(field)) {
+                    invalid.push(field);
+                }
+            });
+
+            if (invalid.length) {
+                var list = '<h2>Errors</h2><ol id="error-list">';
+
+                invalid.forEach(function(field) {
+                    list += '<li><a href="#' + field.id + '">' +
+                        field.previousElementSibling.querySelector('.error-message')
+                        .textContent + '</a></li>';
+                });
+
+                list += '</ol>';
+
+                errors.innerHTML = list;
+                errors.focus();
+            } else {
+                errors.innerHTML = '';
+            }
+        });
+
+        function validate(field) {
+
+            var label = field.previousElementSibling;
+
+            if (!field.value.length) {
+                label.classList.add('is-invalid');
+                field.setAttribute('aria-invalid', 'true');
+                return true;
+            } else if (field.hasAttribute('aria-invalid')) {
+                label.classList.remove('is-invalid');
+                field.removeAttribute('aria-invalid');
+            }
+        }
+    </script>
+
+```
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
