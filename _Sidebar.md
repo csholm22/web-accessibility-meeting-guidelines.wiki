@@ -1,5 +1,0 @@
-* [Document Structure and Landmarks](#document-structure-and-landmarks)
-* [Lists](#lists)
-* [Navigation and Skip Links](#navigation-and-skip-links)
-* [Tables](#tables)
-* [Forms, Focus, and Color Contrast](#forms-focus-and-color-contrast)
