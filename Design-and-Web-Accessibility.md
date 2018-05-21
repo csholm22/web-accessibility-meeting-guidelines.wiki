@@ -1,1 +1,1 @@
-![Design and Web Accessibility Document](https://github.com/csholm22/web-accessibility-meeting-guidelines/blob/master/design.pdf)
+[Design and Web Accessibility Document](https://github.com/csholm22/web-accessibility-meeting-guidelines/blob/master/design.pdf)
