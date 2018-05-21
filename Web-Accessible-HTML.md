@@ -222,6 +222,163 @@ This guideline states that you need to provide more than one way to find pages i
   ```
 
 ## Tables
+A table is used to display data like text, images, links, form fields, etc., in a structured format using rows and columns of cells. 
+
+---
+
+**Tables should not be used for layout**, this is not 1999.
+
+---
+
+
+### Things to keep in mind when structuring a table.
+ 
+* **Table caption:** Used to display a title for the table.
+
+* **Grouping elements for specific sections:** thead, tfoot, and tbody. These are also optional in most simple cases, but they can make more complex tables easier to read and style.
+
+
+
+
+
+
+### Example HTML of Tables (Simple)
+
+```HTML
+
+<h2>Bundles</h2>
+
+      <table>
+        <caption>Basic Bundle</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tfoot>
+          <tr>
+            <td>Cost (with discount)</td>
+            <td>$699</td>
+          </tr>
+        </tfoot>
+        <tbody>
+          <tr>
+            <td>Basic Web Server</td>
+            <td>$199</td>
+          </tr>
+          <tr>
+            <td>Basic Web Design</td>
+            <td>$599</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <caption>Awesome Bundle</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tfoot>
+          <tr>
+            <td>Cost (with discount)</td>
+            <td>$999</td>
+          </tr>
+        </tfoot>
+        <tbody>
+          <tr>
+            <td>Awesome Web Server</td>
+            <td>$299</td>
+          </tr>
+          <tr>
+            <td>Awesome Web Design</td>
+            <td>$799</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <table>
+        <caption>Bundle Upgrades</caption>
+        <thead>
+          <tr>
+            <th scope="col">Product</th>
+            <th scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Accessibility</td>
+            <td>$299</td>
+          </tr>
+          <tr>
+            <td>Search Engine Optimization</td>
+            <td>$199</td>
+          </tr>
+          <tr>
+            <td>Responsive (Mobile Friendly)</td>
+            <td>$599</td>
+          </tr>
+        </tbody>
+      </table>
+```
+
+### Example HTML of Tables (Complex)
+
+```HTML
+      <table>
+        <caption>
+          Bundles
+          <span class="visuallyHidden">: This table has a list of bundles,
+          which are collections of products and services. The first column
+          is the product or service and the second column is the cost. Each
+          bundle includes a total cost, including any discounts.</span>
+        </caption>
+        <thead>
+          <tr>
+            <th id="prod" scope="col">Product</th>
+            <th id="cost" scope="col">Cost</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th id="basic" colspan="2" scope="colgroup">Basic Bundle</th>
+          </tr>
+          <tr>
+            <td headers="basic prod">Basic Web Server</td>
+            <td headers="basic cost">$199</td>
+          </tr>
+          <tr>
+            <td headers="basic prod">Basic Web Design</td>
+            <td headers="basic cost">$599</td>
+          </tr>
+          <tr>
+            <td headers="basic">Cost (with discount)</td>
+            <td headers="basic cost">$699</td>
+          </tr>
+        </tbody>
+        <tbody>
+          <tr>
+            <th id="awesome" colspan="2" scope="colgroup">Awesome Bundle</th>
+          </tr>
+          <tr>
+            <td headers="awesome prod">Awesome Web Server</td>
+            <td headers="awesome cost">$299</td>
+          </tr>
+          <tr>
+            <td headers="awesome prod">Awesome Web Design</td>
+            <td headers="awesome cost">$799</td>
+          </tr>
+          <tr>
+            <td headers="awesome">Cost (with discount)</td>
+            <td headers="awesome cost">$999</td>
+          </tr>
+        </tbody>
+      </table>
+```
+
 
 ## Forms, Focus, and Color Contrast
 
