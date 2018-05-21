@@ -1,5 +1,3 @@
-# Web Accessibility Guidelines wiki!
-
 ## Strive for WCAG level AA
 
 ### Helpful Links
