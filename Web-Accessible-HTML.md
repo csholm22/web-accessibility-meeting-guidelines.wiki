@@ -39,7 +39,7 @@ The second is how the content is structured or the information architecture of y
 
    Mac users can use **Apple's VoiceOver: Launch by pressing Cmd + F5**
 
-
+[Example](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/index.html)
 
 ### Example HTML of a Page
 ```html
@@ -244,6 +244,8 @@ A table is used to display data like text, images, links, form fields, etc., in 
 
 ### Example HTML of Tables (Simple)
 
+[Example Product Page](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/products-alt.html)
+
 ```HTML
 
 <h2>Bundles</h2>
@@ -326,6 +328,8 @@ A table is used to display data like text, images, links, form fields, etc., in 
 ```
 
 ### Example HTML of Tables (Complex)
+
+[Example Product Page](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/products.html)
 
 ```HTML
       <table>
@@ -458,6 +462,10 @@ Forms are one of the most common pitfalls for accessibility.
   This guideline does not apply to time sensitive cases like auctions or reserved seats for events.
 
 ### Example HTML of a form
+
+[Example Contact Page](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/contact.html)
+
+
 ```html
 
         <section id="errors" aria-live="assertive" tabindex="-1"></section>
