@@ -150,6 +150,9 @@ The second is how the content is structured or the information architecture of y
 There isn't a specific requirement that calls for the use of lists, but they are part of meeting Level A 1.3.1 - Info and Relationships. Using lists and meeting this guideline is really dependent on the content you have, so you may not need them. Chances are though, you will.
 
 ### Example HTML of Lists 
+
+[Example Services Page](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/services.html)
+
 ``` HTML
       <h2>How to make an awesome website</h2>
       <ol>
