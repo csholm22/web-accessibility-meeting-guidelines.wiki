@@ -39,9 +39,12 @@ The second is how the content is structured or the information architecture of y
 
    Mac users can use **Apple's VoiceOver: Launch by pressing Cmd + F5**
 
-[Example](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/index.html)
+
 
 ### Example HTML of a Page
+
+[Example Homepage](https://csholm22.github.io/web-accessibility-meeting-guidelines/Acme/index.html)
+
 ```html
         <!doctype html>
         <html lang="en">
