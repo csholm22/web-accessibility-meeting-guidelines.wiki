@@ -1,11 +1,13 @@
 ## Strive for WCAG level AA
 
 ### Helpful Links
-[Revised-508-standards-quick-reference-guide](https://www.section508.gov/refresh-toolkit/revised-508-standards-quick-reference-guide)
 
 [WCAG20 Quick Refence](https://www.w3.org/WAI/WCAG20/quickref/)
 
 [Webaim.org Color Contrast Checker](https://webaim.org/resources/contrastchecker/)
+
+[Revised-508-standards-quick-reference-guide](https://www.section508.gov/refresh-toolkit/revised-508-standards-quick-reference-guide)
+
 
 #### WCAG 2.0 Levels of Conformances
 * Level A - Most basic of web accessibility features
