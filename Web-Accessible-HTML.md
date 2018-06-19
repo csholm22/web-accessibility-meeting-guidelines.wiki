@@ -213,6 +213,16 @@ This guideline states that you need to provide more than one way to find pages i
             <span class="visuallyHidden"> on our products page</span></a>. 
  ```
 
+**Angular Router Link Example**
+
+```HTML
+   <a role="button"
+   (click)="checklistNavigation(oChecklistItem)"
+   (keyup.enter)="checklistNavigation(oChecklistItem)"
+   tabindex="0">
+```
+
+
   ### Level A guideline, 2.4.1 - Bypass Blocks. 
   This guideline states that we provide a way to bypass blocks of content that are repeated across our pages.
   These users use the Tab key, and since most templates always has navigation at the top of the page it can get very frustrating to have to move past each one of those links just to get to the main content. For these users we provide a skip link. A skip link is the very first item on the page that is encountered. It is a link that will take them to the main content.
